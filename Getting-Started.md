@@ -66,7 +66,7 @@ We run `ui.Do()` as a goroutine because it will wait for the function to finish 
 ## Building the UI
 
 ```go
-		name := ui.NewTextField()
+		name := ui.NewEntry()
 		button := ui.NewButton("Greet")
 		greeting := ui.NewLabel("")
 ```

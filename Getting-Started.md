@@ -116,7 +116,10 @@ We want to quit gracefully when the user closes the window. `w.OnClosing()` is a
 
 All that's left now is to show the window.
 
-Build and run this program. You should see this:
+Build and run this program. (In windows , you should use this :
+`go  build  -ldflags  -H=windowsgui  main.go`
+)
+You should see this:
 
 ![example screenshot](http://i.imgur.com/AiO8RHz.png)
 

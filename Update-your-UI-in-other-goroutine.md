@@ -41,13 +41,13 @@ func main() {
 			return true
 		})
 		window.Show()
-		go server(label)
+		go counter(label)
 	})
 	if err != nil {
 		panic(err)
 	}
 }
-func server(label *ui.Label) {
+func counter(label *ui.Label) {
 	for i := 0; i < 5; i++ {
 		time.Sleep(time.Second)
 		ui.QueueMain(func() {

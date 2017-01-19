@@ -1,0 +1,1 @@
+You need to keep your updates to the UI on the same OS thread. Be careful using `go foo()` and then updating the UI from `foo()`. One fix is to create a handler that keeps the [whole execution in the same thread](https://github.com/golang/go/wiki/LockOSThread).

@@ -120,9 +120,11 @@ All that's left now is to show the window.
 Build and run this program. (In windows , you should use this :
 `go  build  -ldflags  -H=windowsgui  main.go`
 )
-You should see this:
+You should see this on a Linux system:
 
 ![example screenshot](http://i.imgur.com/AiO8RHz.png)
+
+And this if you are on OSX:
 
 ![example screenshot osx](https://imgur.com/Lp1ymQV.png)
 

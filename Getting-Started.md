@@ -124,4 +124,6 @@ You should see this:
 
 ![example screenshot](http://i.imgur.com/AiO8RHz.png)
 
+![example screenshot osx](https://imgur.com/Lp1ymQV.png)
+
 And there you have it! You should be good to go for now; the rest of this wiki covers more complex parts of the package.

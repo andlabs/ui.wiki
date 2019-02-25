@@ -1,1 +1,1 @@
-hyi pizda siski sasiski
+Hi! Wiki here!

@@ -2,7 +2,7 @@ Building a go application using _ui_, requires a c and c++ compiler toolchain.
 Bellow are instructions on building an application on various platforms.
 # Building
 ## Windows
-1. [Download/Install MinGW-w64](https://goo-gl.me/3a1qQ)
+1. [Download/Install MinGW-w64](https://sourceforge.net/projects/mingw-w64/)
 2. Set environment variables
     - `CGO_ENABLED=1`
     - `CC=path_of_mingw_gcc_win_threads`
